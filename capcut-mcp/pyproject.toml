@@ -1,0 +1,18 @@
+[project]
+name = "capcut-mcp"
+version = "1.0.0"
+description = "Servidor MCP local para CapCut Desktop en Windows con edicion multipista de borradores JSON y FFmpeg"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Miguel Romero (Miguel Angel Romero Cordova)" }]
+dependencies = [
+    "fastmcp>=2.0.0",
+    "uvicorn>=0.30.0",
+    "starlette>=0.38.0",
+    "pillow>=10.0.0",
+    "imageio-ffmpeg>=0.5.1",
+]
+
+[project.scripts]
+capcut-mcp = "src.capcut_mcp.server:main"

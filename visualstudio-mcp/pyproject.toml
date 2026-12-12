@@ -1,0 +1,16 @@
+[project]
+name = "visualstudio-mcp"
+version = "1.0.0"
+description = "Servidor MCP local para Visual Studio Community 2026 y .NET SDK 10 en Windows"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Miguel Romero (Miguel Angel Romero Cordova)" }]
+dependencies = [
+    "fastmcp>=2.0.0",
+    "uvicorn>=0.30.0",
+    "starlette>=0.38.0",
+]
+
+[project.scripts]
+visualstudio-mcp = "src.visualstudio_mcp.server:main"
